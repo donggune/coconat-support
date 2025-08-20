@@ -8,8 +8,8 @@ Coconat 앱들의 고객 지원 페이지입니다.
 
 ## 🔗 사이트 링크
 
-- **메인 지원 페이지**: https://yourusername.github.io/coconat-support
-- **개인정보 처리방침**: https://yourusername.github.io/coconat-support/privacy.html
+- **메인 지원 페이지**: https://donggune.github.io/coconat-support
+- **개인정보 처리방침**: https://donggune.github.io/coconat-support/privacy.html
 
 ## 📧 문의
 
